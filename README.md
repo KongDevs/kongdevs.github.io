@@ -1,45 +1,24 @@
-Este repositorio contiene el código fuente de mi sitio web personal, diseñado con una interfaz de emulación de terminal. El objetivo es presentar mi trayectoria profesional como **Licenciado en Ciencias de la Informática**, egresado de **UPIICSA - IPN**.
+# Mario Ebromares — Personal Portfolio & Interactive CV
 
-**Link del sitio:** [https://kongdevs.github.io/](https://kongdevs.github.io/)
+[![Live Site](https://img.shields.io/badge/Live-kongdevs.github.io-10b981?style=flat-square)](https://kongdevs.github.io/)
+[![Deploy](https://github.com/KongDevs/kongdevs.github.io/actions/workflows/deploy.yml/badge.svg)](https://github.com/KongDevs/kongdevs.github.io/actions)
 
----
+Source code for my personal and professional portfolio as a **Data Engineer & Security-Focused Python Developer** (UPIICSA - IPN).
 
-## 👨‍💻 Perfil Profesional
-**Lic. Mario Jafet Ebromares Fuentes** *Data Engineer & Cybersecurity Specialist*
+## Architecture & Key Features
+* **Dual Interface (Zero Friction):** Combines an interactive **Terminal Mode** (`root@ebromares:~$`) for technical reviewers with a one-click **Executive Mode** optimized for recruiters and fast scanning.
+* **Semantic & Accessible HTML:** Core experience, certifications, and project summaries render directly in static HTML (no blank screen without JavaScript) for SEO and accessibility.
+* **Evidence-Based Skills:** Replaces arbitrary skill percentages with verifiable context (production experience, certifications, and public repositories).
+* **Automated CI/CD:** Validated and deployed automatically via GitHub Actions to GitHub Pages.
 
-Especialista en la construcción de pipelines de datos escalables y el aseguramiento de infraestructuras críticas. Con un enfoque sólido en la automatización de flujos de trabajo y la integridad de la información, combinando herramientas de Big Data con prácticas de seguridad ofensiva y defensiva.
-
----
-
-## 🛠 Tech Stack General
-
-| Categoría | Tecnologías |
-| :--- | :--- |
-| **Data Engineering** | Apache Airflow, Cloudera (CDP), SQL, Python, ETL/ELT Processes |
-| **Cybersecurity** | Kali Linux, Network Security, Data Recovery, Penetration Testing |
-| **Cloud & DevOps** | Microsoft Azure, Scrum, XP, GitHub Actions |
-| **Frontend/Web** | HTML5, CSS3, JavaScript (Terminal Emulator Engine) |
-
----
-
-## 🚀 Tecnologías del Proyecto (Este Repo)
-
-Para lograr la estética de **Terminal Emulator** y asegurar un despliegue eficiente, utilicé el siguiente stack:
-
-* **JavaScript (Vanilla):** Motor lógico del sitio para el procesamiento de comandos e historial, priorizando la velocidad de respuesta.
-* **HTML5 & CSS3:** Diseño basado en variables CSS para replicar el efecto "CRT/Scanline" y estética hacker.
-* **GitHub Pages:** Hosting estático para el servicio del portafolio.
-* **GitHub Actions:** Pipeline de CI/CD para despliegue automático.
-
----
-
-## 📂 Estructura de Archivos
-
-* `index.html`: Punto de entrada y contenedor de la terminal.
-* `css/`: Estilos para la interfaz monoespaciada y efectos visuales.
-* `js/`: Lógica de comandos (`help`, `about`, `experience`, `projects`).
-* `assets/`: Branding corporativo, iconos y el CV descargable.
-
----
+## Project Structure
+```text
+kongdevs.github.io/
+├── .github/workflows/   # HTML validation & GitHub Pages deployment
+├── assets/              # Icons, branding, and downloadable ATS-ready PDF resume
+├── css/                 # Modular stylesheets (terminal theme + executive layout)
+├── js/                  # Terminal emulator engine & view switcher
+├── index.html           # Landing entry point
+└── cv.html              # Dual-mode interactive CV
 
 **Orgullosamente Politécnico** | *Custos Sub Deo*
